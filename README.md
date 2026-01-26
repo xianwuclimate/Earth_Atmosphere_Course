@@ -38,13 +38,22 @@ Anaconda is a popular distribution of Python for data science that simplifies pa
 
 ---
 
-### Verify Installation
-1. Open a new **terminal** (on macOS/Linux) or **Anaconda Prompt** (on Windows).  
-2. Type:  
-   ```bash
-   conda
+### Verify Installation (Important)
 
-## Step 2. Set Up Your Earth's Atmosphere Course Environment
+> **In case you are not familiar with the terminal or Anaconda Prompt:**  
+> - On **macOS / Linux**, open **Terminal**  
+> - On **Windows**, open **Anaconda Prompt**  
+>  
+> **All commands shown in the gray boxes below (including those in Step 2) must be copied and run in this window.**
+
+1. Open a new **terminal** (macOS/Linux) or **Anaconda Prompt** (Windows).  
+2. Copy and paste the command below, then press **Enter**:
+
+```bash
+conda
+```
+
+## Step 2. Set Up Your Earth's Atmosphere Course Environment 
 
 **1. Create a new folder for this course.** 
    For example, I created a folder named 'EarthAtmos' under /Users/xianwu/Documents/python/teaching/ on my Mac.
@@ -58,10 +67,10 @@ cd /Users/yourusername/Documents/EarthAtmos
 conda config --add channels conda-forge
 ```
 **4. Create a New Python Environment**
-```
-# Create environment with core packages only, let conda resolve dependencies
-conda create -n EarthAtmos -c conda-forge python=3.11 jupyterlab xarray netcdf4 matplotlib numpy cartopy pandas h5netcdf xesmf cmocean scipy
+Create environment with core packages only, let conda resolve dependencies
 
+```
+conda create -n EarthAtmos -c conda-forge python=3.11 jupyterlab xarray netcdf4 matplotlib numpy cartopy pandas h5netcdf xesmf cmocean scipy
 ```
 
 **5. Activate your Environment**
