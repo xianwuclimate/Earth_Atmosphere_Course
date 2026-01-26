@@ -14,7 +14,7 @@ Anaconda is a popular distribution of Python for data science that simplifies pa
 ---
 
 ### For macOS users
-1. Check which processor your Mac has:
+Check which processor your Mac has:
    - Click the **Apple icon** in the top-left corner → **About This Mac**.  
    - Note whether it says **Intel** or **Apple M1/M2/M3 (Apple Silicon)**.  
    You’ll need this information to choose the correct installer.  
