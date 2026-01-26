@@ -104,7 +104,9 @@ conda install dask --force-reinstall
 conda list
 ```
 ## Step 3. Launch Jupyter Lab
-**Enter the course directory, for example,**
+
+### (You need to do this every time you want to start Jupyter Lab)
+**1. Enter the course directory:**
 
 **macOS example:**
 
@@ -117,11 +119,13 @@ cd /Users/xianwu/Documents/python/teaching/EarthAtmos
 cd C:\Users\yourusername\Documents\EarthAtmos
 ```
 
+**2. launch Jupyter lab**
 ```
-#launch Jupyter lab
 jupyter lab
 ```
-**Download the first notebook,** `EarthAtmos_Python_Setup_Test.ipynb`, from this GitHub repository. Save it in your course directory and rename it by adding your name at the end, so it can be submitted later as your homework assignment. For example: `EarthAtmos_Python_Setup_Test_Xian_Wu.ipynb`.
+A new browser window or tab should open automatically with Jupyter Lab.
+
+**3. Download the first notebook,** `EarthAtmos_Python_Setup_Test.ipynb`, from this GitHub repository. Save it in your course directory and rename it by adding your name at the end, so it can be submitted later as your homework assignment. For example: `EarthAtmos_Python_Setup_Test_Xian_Wu.ipynb`.
  
 Run the cells by clicking the play button. Hope this will work for you!
 
