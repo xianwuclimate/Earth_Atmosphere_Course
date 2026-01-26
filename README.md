@@ -107,7 +107,7 @@ cd /Users/yourusername/Documents/yourusername
 #launch Jupyter lab
 jupyter lab
 ```
-**Download the first notebook,** `EarthAtmos_Python_Setup_Test_Analysis.ipynb`, from this GitHub repository. Save it in your course directory and rename it by adding your name at the end, so it can be submitted later as your homework assignment. For example: `EarthAtmos_Lecture1_Introduction_Xian_Wu.ipynb`.
+**Download the first notebook,** `EarthAtmos_Python_Setup_Test.ipynb`, from this GitHub repository. Save it in your course directory and rename it by adding your name at the end, so it can be submitted later as your homework assignment. For example: `EarthAtmos_Python_Setup_Test_Xian_Wu.ipynb`.
  
 Run the cells by clicking the play button. Hope this will work for you!
 
