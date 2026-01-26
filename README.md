@@ -46,12 +46,12 @@ Anaconda is a popular distribution of Python for data science that simplifies pa
 
 ## Step 2. Set Up Your Earth's Atmosphere Course Environment
 
-**1. Create a new folder for this course. ** 
-   For example, I created a folder named 'Earths_Atmosphere' under /Users/xianwu/Documents/python/teaching/ on my Mac.
+**1. Create a new folder for this course.** 
+   For example, I created a folder named 'EarthAtmos' under /Users/xianwu/Documents/python/teaching/ on my Mac.
 
 **2. Navigate to this directory. For example, on macOS:**
 ```
-cd /Users/yourusername/Documents/Earths_Atmosphere
+cd /Users/yourusername/Documents/EarthAtmos
 ```
 **3. Add conda-forge Channel**
 ```
@@ -79,7 +79,7 @@ List environments:
 conda env list
 ```
 
-(Not now) In the future, if you need to install additional packages:
+**(Not now)** In the future, if you need to install additional packages:
 ```
 # Install NetCDF4 (specific version)
 pip install netCDF4==1.6.2
@@ -98,7 +98,7 @@ cd /Users/yourusername/Documents/yourusername
 #launch Jupyter lab
 jupyter lab
 ```
-**Download the first notebook,** `EarthAtmos_Lecture1_Introduction.ipynb`, from this GitHub repository. Save it in your course directory and rename it by adding your name at the end, so it can be submitted later as your homework assignment. For example: `EarthAtmos_Lecture1_Introduction_Xian_Wu.ipynb`.
+**Download the first notebook,** `EarthAtmos_Python_Setup_Test_Analysis.ipynb`, from this GitHub repository. Save it in your course directory and rename it by adding your name at the end, so it can be submitted later as your homework assignment. For example: `EarthAtmos_Lecture1_Introduction_Xian_Wu.ipynb`.
  
 Run the cells by clicking the play button. Hope this will work for you!
 
