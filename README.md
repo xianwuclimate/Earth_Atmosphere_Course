@@ -104,10 +104,14 @@ conda install dask --force-reinstall
 conda list
 ```
 ## Step 3. Launch Jupyter Lab
-#enter the course directorym for example,
+#enter the course directory, for example,
+
+**macOS example:**
+
 ```
 cd /Users/xianwu/Documents/python/teaching/EarthAtmos
 ```
+
 **Windows (PC) example:**
 ```
 cd C:\Users\yourusername\Documents\EarthAtmos
