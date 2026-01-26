@@ -11,21 +11,15 @@ Anaconda is a popular distribution of Python for data science that simplifies pa
 
 👉 If you already have **Anaconda** or **Miniconda** installed on your computer (e.g., from another class), you can **skip this step** and go to **Step 2**.
 
----
-
-### For macOS users
-Check which processor your Mac has:
-   - Click the **Apple icon** in the top-left corner → **About This Mac**.  
-   - Note whether it says **Intel** or **Apple M1/M2/M3 (Apple Silicon)**.  
-   You’ll need this information to choose the correct installer.  
-
----
-
 ### Download and Install
 1. Go to the official Miniconda installation page:  
    [Miniconda Installation Guide](https://www.anaconda.com/docs/getting-started/miniconda/install)  
 
 2. Under **Basic install instructions**, choose your operating system (**Windows** or **macOS/Linux**).  
+   Check which processor your Mac has:
+   - Click the **Apple icon** in the top-left corner → **About This Mac**.  
+   - Note whether it says **Intel** or **Apple M1/M2/M3 (Apple Silicon)**.  
+   You’ll need this information to choose the correct installer.
 
 3. Download the **64-Bit Graphical Installer** that matches your operating system (and processor type if you are on a Mac).  
 
@@ -54,14 +48,24 @@ conda
 ```
 
 ## Step 2. Set Up Your Earth's Atmosphere Course Environment 
+These steps work for **both macOS and Windows (PC)** users.  
+Examples for each operating system are provided where paths differ.
 
 **1. Create a new folder for this course.** 
-   For example, I created a folder named 'EarthAtmos' under /Users/xianwu/Documents/python/teaching/ on my Mac.
+   For example, I use **macOS** and created a folder named 'EarthAtmos' under /Users/xianwu/Documents/python/teaching/ on my Mac.
+   **Windows (PC) example:**  
+   You might place this folder under: C:\Users\yourusername\Documents\
 
-**2. Navigate to this directory. For example, on macOS:**
+**2. Navigate to this directory. 
+For example, on macOS:**
 ```
 cd /Users/yourusername/Documents/EarthAtmos
 ```
+**Windows (PC) example:**
+```
+cd Documents\EarthAtmos
+```
+
 **3. Add conda-forge Channel**
 ```
 conda config --add channels conda-forge
@@ -100,10 +104,16 @@ conda install dask --force-reinstall
 conda list
 ```
 ## Step 3. Launch Jupyter Lab
-#enter the course directory
+#enter the course directorym for example,
 ```
-cd /Users/yourusername/Documents/yourusername
+cd /Users/xianwu/Documents/python/teaching/EarthAtmos
+```
+**Windows (PC) example:**
+```
+cd C:\Users\yourusername\Documents\EarthAtmos
+```
 
+```
 #launch Jupyter lab
 jupyter lab
 ```
