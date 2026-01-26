@@ -104,7 +104,7 @@ conda install dask --force-reinstall
 conda list
 ```
 ## Step 3. Launch Jupyter Lab
-#enter the course directory, for example,
+**Enter the course directory, for example,**
 
 **macOS example:**
 
